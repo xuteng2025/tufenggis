@@ -53,7 +53,7 @@
       "key": "红果",
       "name": "红果短剧",
       "type": 3,
-      "api": "./lib/[短]红果短剧.py",
+      "api": "./lib/红果短剧.py",
       "类型": "影视"
     },
     {
@@ -156,6 +156,7 @@
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
+      "playerType": "1",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -621,13 +622,13 @@
     {
       "name": "432",
       "type": 0,
-      "url": "./lib/M3U直播源 432频道.m3u",
+      "url": "https://live.hacks.tools/tv/iptv4.m3u",
       "playerType": 2
     },
     {
-      "name": "750",
+      "name": "234",
       "type": 0,
-      "url": "./lib/M3U直播源 750频道.m3u",
+      "url": "https://www.ls660.com/TV/iptv.txt",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -649,9 +650,9 @@
       "ua": "okHttp/Mod-1.5.0.0"
     },
     {
-      "name": "YY轮播",
+      "name": "163",
       "type": 0,
-      "url": "./lib/yylunbo.m3u",
+      "url": "http://api.lmxsd.cn/2485.txt",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
